@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2299
+
+- Each mob family dies to its own CC0 sound, and the AUDIO row refuses the shared fallback
+
 ## v0.0.29-P2296
 
 - Every Vale mob spawns at its own Explore spawn point each wave, bosses every 10th wave, randoms on their per-wave chance
@@ -26,7 +30,7 @@ publish - do not edit by hand.
 - One table decides each picture's shipped size, native and web *(fix attempt - still being verified)*
 - Sign-in guesses and code sends are counted in D1, so parallel guesses and a new code no longer beat the limit
 - The hero, unit and building detail section headers follow Text Size through a SectionHeader Label variation, as Nathan answered Yes
-- The Tattered Cloth Hood shows no hood on the hero again, as Nathan answered No *(fix attempt - still being verified)*
+- The Tattered Cloth Hood shows no hood on the hero again, as Nathan answered No
 
 Behind the scenes:
 - The entrance and ring rows are built once, not on every step
@@ -43,7 +47,7 @@ Behind the scenes:
 
 ## v0.0.29-P2256
 
-- The scout draws Simple's own stand-in, not the missing-art card *(fix attempt - still being verified)*
+- The scout draws Simple's own stand-in, not the missing-art card
 
 ## v0.0.29-P2255
 
@@ -51,7 +55,7 @@ Behind the scenes:
 
 ## v0.0.29-P2252
 
-- Pin the hero's HP bar on a mid-trip +HP equip *(fix attempt - still being verified)*
+- Pin the hero's HP bar on a mid-trip +HP equip
 
 Behind the scenes:
 - The roster rows' Details guard finds its button by node name, never by its words
