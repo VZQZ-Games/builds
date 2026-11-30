@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2301
+
+- Standing barriers wall off Defend's march and spawns and draw standing; broken ones open their ground *(fix attempt - still being verified)*
+- The front page takes the Front door layout - Play in your browser and Download for your machine first, the documents move to a Library page
+
 ## v0.0.29-P2299
 
 - Each mob family dies to its own CC0 sound, and the AUDIO row refuses the shared fallback
@@ -15,7 +20,7 @@ publish - do not edit by hand.
 - The wolf and alpha wolf walk, face you or away and keel over when they die
 - Flag writes never push a rollback record out of the save history *(fix attempt - still being verified)*
 - Cost-reduction topics lower real prices, Party cap topics raise their caps, the bonus text says 5%
-- Keeping an unreadable device copy is refused, and a pick whose write fails holds the fortress again *(fix attempt - still being verified)*
+- Keeping an unreadable device copy is refused, and a pick whose write fails holds the fortress again
 
 ## v0.0.29-P2287
 
