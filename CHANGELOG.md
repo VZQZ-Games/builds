@@ -4,6 +4,22 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2341
+
+- A dialog answers once, March refusals reuse one popup, story cards queue, and freed windows never trip a typed loop *(fix attempt - still being verified)*
+- Icon and currency sizing follow the screen's shape, not the device, so a tablet or sideways phone gets desktop sizing *(fix attempt - still being verified)*
+- The lock holder answers on its own thread, so a second launch waits at most a second *(fix attempt - still being verified)*
+- The Map window opens at its default-layout size, so its title reads whole on desktop *(fix attempt - still being verified)*
+- A guard that gives up the chase heals back to full, so it cannot be shot down from outside its ring *(fix attempt - still being verified)*
+- Ending Customize HUD drops a held title bar or resize corner, so the next Customize HUD never moves a window with no button held *(fix attempt - still being verified)*
+- Every Join the Discord button opens a never-expiring invite to #welcome *(fix attempt - still being verified)*
+- Spiders and bugs, and the snowman, die to their Sound B, as Nathan picked
+
+Behind the scenes:
+- Bring 68 design docs back in line with the code
+- D-75's legibility boost follows the screen's shape, platform sets only the default style
+- 4 more small changes under the hood
+
 ## v0.0.29-P2301
 
 - Standing barriers wall off Defend's march and spawns and draw standing; broken ones open their ground *(fix attempt - still being verified)*
@@ -18,7 +34,7 @@ publish - do not edit by hand.
 - Every Vale mob spawns at its own Explore spawn point each wave, bosses every 10th wave, randoms on their per-wave chance
 - Enemies spawn at the Vale's Explore spawn points, the same set every wave
 - The wolf and alpha wolf walk, face you or away and keel over when they die
-- Flag writes never push a rollback record out of the save history *(fix attempt - still being verified)*
+- Flag writes never push a rollback record out of the save history
 - Cost-reduction topics lower real prices, Party cap topics raise their caps, the bonus text says 5%
 - Keeping an unreadable device copy is refused, and a pick whose write fails holds the fortress again
 
@@ -30,9 +46,9 @@ publish - do not edit by hand.
 ## v0.0.29-P2285
 
 - A size dot picks its own size; a tap on the rest of the dots' strip steps 1, 2, 3, 1
-- RENDER-EXEMPT leads with a kind from a closed list; no-pixel-change names its pin *(fix attempt - still being verified)*
+- RENDER-EXEMPT leads with a kind from a closed list; no-pixel-change names its pin
 - With the world Range Ring off, the hero's ring rays are cast only when the minimap reads them, not on every step
-- One table decides each picture's shipped size, native and web *(fix attempt - still being verified)*
+- One table decides each picture's shipped size, native and web
 - Sign-in guesses and code sends are counted in D1, so parallel guesses and a new code no longer beat the limit
 - The hero, unit and building detail section headers follow Text Size through a SectionHeader Label variation, as Nathan answered Yes
 - The Tattered Cloth Hood shows no hood on the hero again, as Nathan answered No
