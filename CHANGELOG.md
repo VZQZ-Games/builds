@@ -4,6 +4,16 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2371
+
+- Every entity's inspect screen is its full stat ledger
+- Generated costs and times clamp at one price ceiling, and the building suite walks every top level *(fix attempt - still being verified)*
+- The summary check fails when it cannot read the PR's files *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Every run end stops through one stop - a kill shot in the air pays, Equipment closes and the fight lets go on Return, Retreat, the repair and Defend exits and entering the keep, not only on a death
+- Callers reach the HUD coordinator; delete the REGION 3 forwarders
+
 ## v0.0.29-P2341
 
 - A dialog answers once, March refusals reuse one popup, story cards queue, and freed windows never trip a typed loop *(fix attempt - still being verified)*
