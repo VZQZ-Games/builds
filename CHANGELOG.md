@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2389
+
+- Nathan's Vale square marks are a data file the ground mask is baked from
+- One key list for the check-bugfix-shape body keys
+
+Behind the scenes:
+- Every autoload connection a mode makes is held for its time in the tree, so _exit_tree hand-writes no disconnect
+
 ## v0.0.29-P2371
 
 - Every entity's inspect screen is its full stat ledger
@@ -56,7 +64,7 @@ Behind the scenes:
 ## v0.0.29-P2285
 
 - A size dot picks its own size; a tap on the rest of the dots' strip steps 1, 2, 3, 1
-- RENDER-EXEMPT leads with a kind from a closed list; no-pixel-change names its pin
+- RENDER-EXEMPT leads with a kind from a closed list; no-pixel-change names its pin *(fix attempt - still being verified)*
 - With the world Range Ring off, the hero's ring rays are cast only when the minimap reads them, not on every step
 - One table decides each picture's shipped size, native and web
 - Sign-in guesses and code sends are counted in D1, so parallel guesses and a new code no longer beat the limit
