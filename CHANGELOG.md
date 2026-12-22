@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2400
+
+- Armor cuts the hit that lands, and a posted hero fights with their own stats
+- A hero's inspect screen shows the hero's own stats, with no commander sum added
+
 ## v0.0.29-P2398
 
 - Maintenance build (no player-facing changes in this range).
