@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2412
+
+- One touch on the size-dot strip steps one size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2410
 
 - The castle outlines him wherever it covers him, and only there
