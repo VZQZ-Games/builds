@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2406
+
+- Wave Details shows every weapon firing and the core's armor
+- No background shows between his neck and an open collar *(fix attempt - still being verified)*
+- Running in a hide or leather chest, plate legs cover no more of the skirt than the tunic's own legs *(fix attempt - still being verified)*
+
 ## v0.0.29-P2403
 
 - Maintenance build (no player-facing changes in this range).
