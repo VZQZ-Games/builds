@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2402
+
+- Another outfit's trousers stay behind the tunic mid-stride
+
 ## v0.0.29-P2400
 
 - Armor cuts the hit that lands, and a posted hero fights with their own stats
