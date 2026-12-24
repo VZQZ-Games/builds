@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2451
+
+- A mid-run speed raise reaches every fortress weapon *(fix attempt - still being verified)*
+- A Dependabot version-pin bump needs no PROCESS-PRIOR-ART line
+
 ## v0.0.29-P2449
 
 - Cancel on an email sign-in stays cancelled, and a new address starts clean *(fix attempt - still being verified)*
