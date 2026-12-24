@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2428
+
+- Keep telling the server this device is playing until it hears *(fix attempt - still being verified)*
+- The Game Log draws only the new line, and nothing while hidden *(fix attempt - still being verified)*
+
 ## v0.0.29-P2426
 
 - "Remember me" unticked stores nothing, and a refused sign-in ends *(fix attempt - still being verified)*
