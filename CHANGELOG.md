@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2432
+
+- Settings stay in memory, save once you stop, and a damaged file is set aside *(fix attempt - still being verified)*
+
+Behind the scenes:
+- The Character tab and the entity tabs share one parent, StatTabBase, and their pasted 21 lines go
+
 ## v0.0.29-P2430
 
 - A fast double press answers a popup once *(fix attempt - still being verified)*
