@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2443
+
+- Cancel stops a Google sign-in until it finishes, and stray browser connections no longer break it *(fix attempt - still being verified)*
+- A save with many large runs keeps the copy the server checks *(fix attempt - still being verified)*
+- Exploring no longer repeats the doorway, fog and sight-ring work every frame *(fix attempt - still being verified)*
+
 ## v0.0.29-P2440
 
 - The castle draws its walls broken while they are down
