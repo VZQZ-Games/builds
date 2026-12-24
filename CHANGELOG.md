@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2437
+
+- A cleared barrier is as sharp as the ground in the browser *(fix attempt - still being verified)*
+
 ## v0.0.29-P2432
 
 - Settings stay in memory, save once you stop, and a damaged file is set aside *(fix attempt - still being verified)*
