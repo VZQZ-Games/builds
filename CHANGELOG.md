@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2456
+
+- Maintenance build (no player-facing changes in this range).
+
+Behind the scenes:
+- One "confirm this spend" card, raised one way, from lists and item windows alike
+
 ## v0.0.29-P2454
 
 - The ruins repair is refused when its price is missing *(fix attempt - still being verified)*
