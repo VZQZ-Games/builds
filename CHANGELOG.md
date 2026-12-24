@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2454
+
+- The ruins repair is refused when its price is missing *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Both hero screens draw their hero slots through one card
+
 ## v0.0.29-P2451
 
 - A mid-run speed raise reaches every fortress weapon *(fix attempt - still being verified)*
