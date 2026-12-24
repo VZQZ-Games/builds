@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2426
+
+- "Remember me" unticked stores nothing, and a refused sign-in ends *(fix attempt - still being verified)*
+- A queue slot restyles only when its look changes *(fix attempt - still being verified)*
+
 ## v0.0.29-P2424
 
 - Maintenance build (no player-facing changes in this range).
