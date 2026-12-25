@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2484
+
+- A slow game load no longer uses up the start page's update check *(fix attempt - still being verified)*
+- The abominable snowman wears his own yeti body in 3D
+- An update file cut short is caught and removed *(fix attempt - still being verified)*
+
 ## v0.0.29-P2480
 
 - Maintenance build (no player-facing changes in this range).
