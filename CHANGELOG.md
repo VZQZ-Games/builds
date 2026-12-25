@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2478
+
+- Game windows stay on the edge you put them on *(fix attempt - still being verified)*
+- A lead's sign-off carries across a main update when the change holds a picture or model *(fix attempt - still being verified)*
+
+Behind the scenes:
+- The Hall shares its screen code with the Armory and Guardhouse
+
 ## v0.0.29-P2474
 
 - A refused browser save and a damaged update no longer stay silent *(fix attempt - still being verified)*
