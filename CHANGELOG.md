@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2469
+
+- The update and news checks give up when the connection stalls *(fix attempt - still being verified)*
+
 ## v0.0.29-P2465
 
 - Walking up to a doorway anywhere along its front wall opens it *(fix attempt - still being verified)*
