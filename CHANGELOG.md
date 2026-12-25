@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2487
+
+- An Explore nobody is playing no longer autosaves every beat *(fix attempt - still being verified)*
+- A removed update is noticed and fetched again *(fix attempt - still being verified)*
+
 ## v0.0.29-P2484
 
 - A slow game load no longer uses up the start page's update check *(fix attempt - still being verified)*
