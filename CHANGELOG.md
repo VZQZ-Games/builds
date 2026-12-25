@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2474
+
+- A refused browser save and a damaged update no longer stay silent *(fix attempt - still being verified)*
+- The daily floor follow keeps a count the tree cannot measure instead of dying on it *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Stat upgrades spend gold through the one guarded spend
+
 ## v0.0.29-P2471
 
 - Maintenance build (no player-facing changes in this range).
