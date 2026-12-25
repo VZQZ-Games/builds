@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2458
+
+- Leaving Settings with an unsaved change asks first, and a kept window mode stays kept *(fix attempt - still being verified)*
+
 ## v0.0.29-P2456
 
 - Maintenance build (no player-facing changes in this range).
