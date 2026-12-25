@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2496
+
+- An open gear list comes in front of the window beside it *(fix attempt - still being verified)*
+- A paused hero keeps his name on Resume *(fix attempt - still being verified)*
+
 ## v0.0.29-P2493
 
 - The Deployed Heroes sheet's count follows every assign and unassign *(fix attempt - still being verified)*
