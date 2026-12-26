@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2541
+
+- Each wave you defend against now brings tougher, harder-hitting enemies, and the waves come faster the longer you last
+- Turning the phone never leaves the start page taller than the screen *(fix attempt - still being verified)*
+
 ## v0.0.29-P2538
 
 - Enemies and the things you gather now stand with their feet on their spot on every map
