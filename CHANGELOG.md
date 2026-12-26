@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2522
+
+- On a desktop window 1600 wide, the Barracks page now fits with the recruit list open, so its close button and the gear are no longer cut off
+- Reset in Customize HUD now puts every window back exactly where a new game has it *(fix attempt - still being verified)*
+
 ## v0.0.29-P2520
 
 - A building whose upgrade is already in the Builder's queue now says so on its Improve button *(fix attempt - still being verified)*
