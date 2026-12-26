@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2550
+
+- On a Mac, the launcher now downloads only what changed in an update instead of the whole game
+- The Vale's tents, the arena and the wreckage of the opening battle are solid now, so you walk around them instead of through them
+
 ## v0.0.29-P2548
 
 - The words before the Throne agree with each other and the game
