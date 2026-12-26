@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2535
+
+- He no longer stands on the water falling into the well
+
+Behind the scenes:
+- The world and art documents show everything the game has
+
 ## v0.0.29-P2530
 
 - The Download PDF button always gives the PDF from the latest publish *(fix attempt - still being verified)*
