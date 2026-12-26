@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2543
+
+- Enemies you defeat while defending now drop Spoils, which you can spend mid-fight on stat boosts that last until the run ends
+
 ## v0.0.29-P2541
 
 - Each wave you defend against now brings tougher, harder-hitting enemies, and the waves come faster the longer you last
