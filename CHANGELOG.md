@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2516
+
+- The floating Full screen button is gone on small and touch pages, where Settings carries it *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Split eight tangled functions into named pieces
+
 ## v0.0.29-P2513
 
 - The Full screen button leaves the game's top-right icons on a phone-size page *(fix attempt - still being verified)*
@@ -15,7 +22,7 @@ publish - do not edit by hand.
 
 ## v0.0.29-P2509
 
-- Maintenance build (no player-facing changes in this range).
+- In the cave, your hero no longer walks over cliff edges and rock tops
 
 ## v0.0.29-P2507
 
