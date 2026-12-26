@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2538
+
+- Enemies and the things you gather now stand with their feet on their spot on every map
+
+Behind the scenes:
+- Icons and Portraits names every stat picture
+
 ## v0.0.29-P2535
 
 - He no longer stands on the water falling into the well
