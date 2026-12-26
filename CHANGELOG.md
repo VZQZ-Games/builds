@@ -4,51 +4,60 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2520
+
+- A building whose upgrade is already in the Builder's queue now says so on its Improve button *(fix attempt - still being verified)*
+- Town and player names at the top of the screen now read in full on a phone, or end in dots when they are too long
+
 ## v0.0.29-P2516
 
 - The floating Full screen button is gone on small and touch pages, where Settings carries it *(fix attempt - still being verified)*
 
-Behind the scenes:
-- Split eight tangled functions into named pieces
-
 ## v0.0.29-P2513
 
 - The Full screen button leaves the game's top-right icons on a phone-size page *(fix attempt - still being verified)*
-- Two presses in one frame act once on Salvage, the Throne, shared yes/no, pause and the item card *(fix attempt - still being verified)*
+- A fast double press on Salvage, Take the Throne, Pause or any yes/no popup now counts once *(fix attempt - still being verified)*
 
 ## v0.0.29-P2510
 
-- Maintenance build (no player-facing changes in this range).
+- At the biggest text size, the start page scrolls and its buttons, sentry rows and loot names read in full
 
 ## v0.0.29-P2509
 
 - In the cave, your hero no longer walks over cliff edges and rock tops
+- Settings now lets you make the text even bigger, up to 180%
 
 ## v0.0.29-P2507
 
-- Maintenance build (no player-facing changes in this range).
+- Turning the screen while customizing the HUD and then pressing Cancel now puts enlarged windows back correctly too
 
 ## v0.0.29-P2505
 
-- Maintenance build (no player-facing changes in this range).
+- The start page no longer runs under the version strip, and it fits a phone held sideways
+- Turning the screen while customizing the HUD and then pressing Cancel no longer throws windows to the wrong side
 
 ## v0.0.29-P2503
 
-- Maintenance build (no player-facing changes in this range).
+- Opening Customize HUD and saving without changes no longer nudges the map and zoom buttons down on some phones
 
 ## v0.0.29-P2502
 
-- Customize HUD leaves windows you did not touch where they were *(fix attempt - still being verified)*
+- Cancel in Customize HUD now puts every window back exactly where it was
+- Opening Customize HUD and saving no longer moves windows you did not touch *(fix attempt - still being verified)*
+- Story pages now show their words beside the picture on a phone held sideways and on a wide desktop window
+- Purchase confirmations now fit a phone held sideways, so Cancel and Confirm are always on screen
 
 ## v0.0.29-P2496
 
-- An open gear list comes in front of the window beside it *(fix attempt - still being verified)*
+- Opening a window's settings now brings that window to the front, so its Size buttons always answer *(fix attempt - still being verified)*
 - A paused hero keeps his name on Resume *(fix attempt - still being verified)*
 
 ## v0.0.29-P2493
 
-- The Deployed Heroes sheet's count follows every assign and unassign *(fix attempt - still being verified)*
-- A damaged update is noticed and fetched again on older installs *(fix attempt - still being verified)*
+- On a wide screen, the small map's settings list now opens below the top bar, so its Size row can be used
+- The Camp hero sheet's count now updates as you assign and unassign heroes *(fix attempt - still being verified)*
+- On Windows, leaving a Google sign-in early no longer leaves its window open
+- The Windows launcher now notices a damaged update and gets it again *(fix attempt - still being verified)*
 
 ## v0.0.29-P2489
 
