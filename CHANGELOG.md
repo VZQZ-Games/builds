@@ -4,6 +4,15 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2527
+
+- The start page's version line reads in full on a phone held sideways *(fix attempt - still being verified)*
+- The gate judge notices when GitHub cuts a PR's file list short *(fix attempt - still being verified)*
+
+Behind the scenes:
+- The About channel and front page name the web browser
+- The four story documents match the game
+
 ## v0.0.29-P2522
 
 - On a desktop window 1600 wide, the Barracks page now fits with the recruit list open, so its close button and the gear are no longer cut off
