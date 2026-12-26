@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2545
+
+- You can now go back to your fortress in the middle of a defense to build, train and research, then return to the same fight
+- Phones and tablets draw at most 60 frames a second
+
 ## v0.0.29-P2543
 
 - Enemies you defeat while defending now drop Spoils, which you can spend mid-fight on stat boosts that last until the run ends
