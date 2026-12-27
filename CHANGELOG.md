@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2628
+
+- The Xbox's Full screen button sits at the empty top centre, off the game's icons *(fix attempt - still being verified)*
+- A list card's status word has a line of its own and never covers the card's text *(fix attempt - still being verified)*
+
+Behind the scenes:
+- The sizing guide names both portrait drawing sizes
+
 ## v0.0.29-P2623
 
 - The build's browser check installs the module it needs
