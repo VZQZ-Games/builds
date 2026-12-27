@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2569
+
+- Release notes no longer show stray asterisks
+- The website shows the game's new castle icon
+- Fight screens now have a dark wood and cut stone look that takes its colours from the theme you pick in Settings
+- A tap brings the hidden Full screen button back *(fix attempt - still being verified)*
+- Words, buttons and pictures are an eighth larger on a phone held upright
+
 ## v0.0.29-P2562
 
 - The get-ready card now marks an empty weapon slot or guard post in red, so you spot it before the fight
