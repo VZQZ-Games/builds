@@ -4,6 +4,15 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2558
+
+- With large text, the area bar stays in the same place when you save your screen layout and when you restart the game
+- The game has a new app icon, a redrawn castle
+- Raising a stat to its limit now earns a bonus, and part of it stays when the limit goes up
+- Tapping a building from a distance now walks you to its door *(fix attempt - still being verified)*
+- Before you explore or defend, a card now shows your gear or your garrison and your main stats, so you can check you are ready
+- Exported builds scramble the save file
+
 ## v0.0.29-P2550
 
 - On a Mac, the launcher now downloads only what changed in an update instead of the whole game
