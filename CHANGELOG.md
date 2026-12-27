@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2562
+
+- The get-ready card now marks an empty weapon slot or guard post in red, so you spot it before the fight
+- The server's totals never reach the player's device
+- The server keeps its own totals
+
 ## v0.0.29-P2558
 
 - With large text, the area bar stays in the same place when you save your screen layout and when you restart the game
