@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2621
+
+- A saved battle layout fits a later text size *(fix attempt - still being verified)*
+- Health bar labels resize with the text during a battle *(fix attempt - still being verified)*
+- The tap that shows the hidden Full screen button no longer leaves full screen *(fix attempt - still being verified)*
+- Loading an older copy no longer washes a mark off an edited count *(fix attempt - still being verified)*
+
 ## v0.0.29-P2616
 
 - A wiped spent or lost count stays marked while play passes its old figure *(fix attempt - still being verified)*
