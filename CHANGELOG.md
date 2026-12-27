@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2601
+
+- A lead can clear a check dropped on purpose when an approved card asks for it
+- A long town name no longer pushes the Fortress screen off the edge of the phone
+
 ## v0.0.29-P2598
 
 - The Spoils number stays orange when you change the colour theme during a fight
