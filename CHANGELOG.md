@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2606
+
+- Hold-to-learn help no longer opens under your finger or runs off the bottom of the screen
+- The Magic and Holy headings in the Forge now have their own pictures: a spell book and a cross shield
+
 ## v0.0.29-P2601
 
 - A lead can clear a check dropped on purpose when an approved card asks for it
