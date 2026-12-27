@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2572
+
+- The game's icon on Android phones now shows the whole castle
+- Section headings on the management screens now show a small drawn picture beside their title
+- The floating Full screen button is on the Xbox only, so it no longer covers a computer's icons *(fix attempt - still being verified)*
+
 ## v0.0.29-P2569
 
 - Release notes no longer show stray asterisks
