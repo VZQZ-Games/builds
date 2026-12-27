@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2579
+
+- The start page tip about Abandon now says what it costs
+- On a phone held upright with the largest text, buttons, tabs and windows now stay inside the screen, even if you turn the phone while a window is open
+
 ## v0.0.29-P2576
 
 - A new Privacy page in the menu says what the game sends us, and lets you turn crash reports off
