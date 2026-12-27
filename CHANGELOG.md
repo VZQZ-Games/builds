@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2623
+
+- The build's browser check installs the module it needs
+
+Behind the scenes:
+- Five weak store screenshots taken again
+
 ## v0.0.29-P2621
 
 - A saved battle layout fits a later text size *(fix attempt - still being verified)*
