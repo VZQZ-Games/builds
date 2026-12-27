@@ -4,6 +4,16 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2585
+
+- On a phone held upright, every tab on the Builder stats sheet now stays on the screen
+- Lists can now be sorted A to Z from the Filter row
+- The Builder, Library, Forge and Barracks windows now show a small picture beside Building, Research, Smithing and Training
+- The browser's first page wears the start screen's look *(fix attempt - still being verified)*
+
+Behind the scenes:
+- A newer push or edit never cancels a check under way
+
 ## v0.0.29-P2579
 
 - The start page tip about Abandon now says what it costs
