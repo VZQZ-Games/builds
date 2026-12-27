@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2592
+
+- An older build no longer puts an old crash reporter back on the website *(fix attempt - still being verified)*
+- Copy game data opened in Defend logs no error *(fix attempt - still being verified)*
+
 ## v0.0.29-P2589
 
 - The gear menu now has Player Guides: tap one to read it on the website
