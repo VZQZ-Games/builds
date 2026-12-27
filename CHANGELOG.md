@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2616
+
+- A wiped spent or lost count stays marked while play passes its old figure *(fix attempt - still being verified)*
+- The printed guides keep headings with their tables and have a readable footer *(fix attempt - still being verified)*
+
 ## v0.0.29-P2611
 
 - With larger text, a queue slot now shows its name and its full time left even when the timer runs for days
