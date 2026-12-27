@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2589
+
+- The gear menu now has Player Guides: tap one to read it on the website
+- With the phone sideways and the largest text, the fight's stats sheet now scrolls to its last row and the map no longer covers your health
+- The start page tips were checked against the game and the untrue ones reworded
+
 ## v0.0.29-P2585
 
 - On a phone held upright, every tab on the Builder stats sheet now stays on the screen
