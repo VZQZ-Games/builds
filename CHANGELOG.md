@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2632
+
+- Long gear names on the get-ready screen no longer split in the middle of a word at large text sizes *(fix attempt - still being verified)*
+- The zoom buttons stay clear of the Options tab after a screen resize *(fix attempt - still being verified)*
+
 ## v0.0.29-P2628
 
 - The Xbox's Full screen button sits at the empty top centre, off the game's icons *(fix attempt - still being verified)*
