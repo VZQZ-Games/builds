@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2611
+
+- With larger text, a queue slot now shows its name and its full time left even when the timer runs for days
+- The number badges on the action buttons are now easy to read on small windows and no longer cover the icons
+
+Behind the scenes:
+- A check's results file is never saved onto a change
+
 ## v0.0.29-P2606
 
 - Hold-to-learn help no longer opens under your finger or runs off the bottom of the screen
