@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2576
+
+- A new Privacy page in the menu says what the game sends us, and lets you turn crash reports off
+- Three start page tips now say what the game really does
+- Enemy windows, wave details and the battle report now show a picture for slashing, piercing and bludgeoning damage
+
 ## v0.0.29-P2572
 
 - The game's icon on Android phones now shows the whole castle
