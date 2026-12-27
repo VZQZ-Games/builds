@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2598
+
+- The Spoils number stays orange when you change the colour theme during a fight
+- On a phone, hold a finger on an icon, a building in the icon list, a loot tile or a Wallet row to see what it is
+- The server marks edited running counts for rankings to skip *(fix attempt - still being verified)*
+- On a phone held upright, the Builder page fits the screen at the largest text, and the lines that say what unlocks a building show in full
+
 ## v0.0.29-P2592
 
 - An older build no longer puts an old crash reporter back on the website *(fix attempt - still being verified)*
