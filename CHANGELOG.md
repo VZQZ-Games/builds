@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2671
+
+- All the text in an upgrade's window now grows with the Text Size setting
+- On Xbox, the Full screen button no longer covers the title on the sign-in page when text is large
+- Skills that are not on sale yet no longer say they cost nothing
+- On a phone held sideways, the Character page now fits the screen, even with the largest text *(fix attempt - still being verified)*
+
 ## v0.0.29-P2667
 
 - On a phone held sideways, the Armory page now fits the screen, even with the largest text *(fix attempt - still being verified)*
