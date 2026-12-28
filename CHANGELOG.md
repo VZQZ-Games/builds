@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2640
+
+- The filter options in the Armory and Guardhouse now fit on an upright phone at the largest text size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2638
 
 - Guard and weapon skills now work: damage, attack speed and range in Defend, and cost and speed when you recruit or craft. Guard Assault is on sale at a fully built Barracks
