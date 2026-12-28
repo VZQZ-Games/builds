@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2667
+
+- On a phone held sideways, the Armory page now fits the screen, even with the largest text *(fix attempt - still being verified)*
+
 ## v0.0.29-P2666
 
 - With large text on a phone, the window for a maxed upgrade now fits the screen *(fix attempt - still being verified)*
