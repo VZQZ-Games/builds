@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2673
+
+- The Barracks, Builder and Library pages no longer run off the side of a phone held sideways at the largest text size *(fix attempt - still being verified)*
+- Short skill names in the Hall no longer stack one word to a line at the largest text size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2671
 
 - All the text in an upgrade's window now grows with the Text Size setting
