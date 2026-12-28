@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2661
+
+- On Android, alerts for finished work now also arrive after you leave with the Quit button
+- A battle layout saved by an older build fits a later text size *(fix attempt - still being verified)*
+- Soldier health, soldier armor and weapon durability are off sale until something in Defend can hurt a soldier or weapon. Gold spent on them is returned *(fix attempt - still being verified)*
+
 ## v0.0.29-P2657
 
 - Your phone can now tell you when a building, study, craft or recruit finishes while the game is closed; turn it on in Settings, General
