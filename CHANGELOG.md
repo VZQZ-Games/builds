@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2645
+
+- The Throne's description has one full stop in the guides *(fix attempt - still being verified)*
+- A text size change around leaving the screen logs no error and is laid out on return *(fix attempt - still being verified)*
+- Turning your phone sideways while playing no longer leaves the right side of the building pages blank *(fix attempt - still being verified)*
+- The Apple package lists every way round *(fix attempt - still being verified)*
+- Tapping the broken swamp dock from a distance now always walks you to it and opens its card *(fix attempt - still being verified)*
+
 ## v0.0.29-P2640
 
 - The filter options in the Armory and Guardhouse now fit on an upright phone at the largest text size *(fix attempt - still being verified)*
