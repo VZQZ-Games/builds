@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2638
+
+- Guard and weapon skills now work: damage, attack speed and range in Defend, and cost and speed when you recruit or craft. Guard Assault is on sale at a fully built Barracks
+- Raising the Treasury, Academy, Walls and Stonemason now gives you more gold, more XP, tougher walls and faster wall repair with every level
+- Six endless upgrades at the Forge and Barracks that had no effect yet now show Coming soon and can no longer be bought; levels you already own are kept
+
 ## v0.0.29-P2634
 
 - Long gear names on the get-ready screen no longer split in the middle of a word at any window size *(fix attempt - still being verified)*
