@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2676
+
+- The Construction Queue heading no longer splits in the middle of a word at the largest text size
+- On a wide screen or a phone held sideways, you can reach your Fortress and Camp skills again *(fix attempt - still being verified)*
+
 ## v0.0.29-P2673
 
 - The Barracks, Builder and Library pages no longer run off the side of a phone held sideways at the largest text size *(fix attempt - still being verified)*
