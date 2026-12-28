@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2664
+
+- Saving or discarding settings is quicker *(fix attempt - still being verified)*
+- With large text, a finished queue slot now shows the whole name and level of what you last completed *(fix attempt - still being verified)*
+
 ## v0.0.29-P2661
 
 - On Android, alerts for finished work now also arrive after you leave with the Quit button
