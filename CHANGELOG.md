@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2650
+
+- Headings in the narrowest building list are no longer cut off
+- The guide page check finds every table row cut by a page edge *(fix attempt - still being verified)*
+- Labs, buildings, crafts and recruits now keep counting down while the game is closed *(fix attempt - still being verified)*
+- Level Up buttons in the Guardhouse no longer run off the screen at the largest text size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2645
 
 - The Throne's description has one full stop in the guides *(fix attempt - still being verified)*
