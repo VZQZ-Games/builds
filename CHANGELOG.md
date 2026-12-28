@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2678
+
+- On a sideways screen, the Barracks, Forge, Research and Builder lists now use the full height of the page, so every row can be reached at any text size
+
 ## v0.0.29-P2676
 
 - The Construction Queue heading no longer splits in the middle of a word at the largest text size
