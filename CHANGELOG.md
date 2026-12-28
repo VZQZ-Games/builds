@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2634
+
+- Long gear names on the get-ready screen no longer split in the middle of a word at any window size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2632
 
 - Long gear names on the get-ready screen no longer split in the middle of a word at large text sizes *(fix attempt - still being verified)*
