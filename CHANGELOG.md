@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2666
+
+- With large text on a phone, the window for a maxed upgrade now fits the screen *(fix attempt - still being verified)*
+- On Xbox, the Full screen button no longer covers a long fortress or hero name *(fix attempt - still being verified)*
+
 ## v0.0.29-P2664
 
 - Saving or discarding settings is quicker *(fix attempt - still being verified)*
