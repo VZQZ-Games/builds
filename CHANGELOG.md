@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2657
+
+- Your phone can now tell you when a building, study, craft or recruit finishes while the game is closed; turn it on in Settings, General
+- With a long name, the Character page no longer runs off a short sideways screen
+- The icons page lists the three new fight window pictures *(fix attempt - still being verified)*
+- With large text on a sideways phone, you can slide the Wallet's list from any row *(fix attempt - still being verified)*
+
 ## v0.0.29-P2652
 
 - The Fortress Reinforcement and Wall Reinforcement upgrades now state the HP each level really adds: +10 and +20
