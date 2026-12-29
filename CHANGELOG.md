@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2714
+
+- On the start page, Cancel and Quit no longer end up under the version line at the bottom of the screen *(fix attempt - still being verified)*
+- Battle windows now come back to where they were after you turn your phone or resize the game
+- The daily floor change lowers only the enforced counts *(fix attempt - still being verified)*
+- An empty cloud save can no longer replace your fortress
+
 ## v0.0.29-P2708
 
 - Maintenance build (no player-facing changes in this range).
