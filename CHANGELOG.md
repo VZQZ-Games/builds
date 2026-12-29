@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2700
+
+- Stars, check marks and small arrows now show properly in the web version instead of empty boxes *(fix attempt - still being verified)*
+- The game opens on the title alone, not the whole game *(fix attempt - still being verified)*
+- Half a download never becomes the web game's saved base *(fix attempt - still being verified)*
+- The icon and tileset audits read their folders from the files *(fix attempt - still being verified)*
+
 ## v0.0.29-P2696
 
 - The Fortress and Camp pages no longer change their stat rows just after opening on a computer *(fix attempt - still being verified)*
