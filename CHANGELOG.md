@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2721
+
+- The hero's neck now sits cleanly inside his collar, with no grey patch at the back *(fix attempt - still being verified)*
+- The Customize HUD buttons now all fit on a phone screen at the largest text size
+
 ## v0.0.29-P2719
 
 - The dragon, bandits and goblins now stand on soft shadows you can see
