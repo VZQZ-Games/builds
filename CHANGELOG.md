@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2719
+
+- The dragon, bandits and goblins now stand on soft shadows you can see
+
+Behind the scenes:
+- The accounts document covers an empty cloud save
+
 ## v0.0.29-P2715
 
 - You can now cancel while the game is signing you in, and you stay on the account you were already using
