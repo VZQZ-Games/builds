@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2703
+
+- Maintenance build (no player-facing changes in this range).
+
+Behind the scenes:
+- A change players can see carries its release-notes sentence
+
 ## v0.0.29-P2700
 
 - Stars, check marks and small arrows now show properly in the web version instead of empty boxes *(fix attempt - still being verified)*
