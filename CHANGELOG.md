@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2715
+
+- You can now cancel while the game is signing you in, and you stay on the account you were already using
+
 ## v0.0.29-P2714
 
 - On the start page, Cancel and Quit no longer end up under the version line at the bottom of the screen *(fix attempt - still being verified)*
