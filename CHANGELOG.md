@@ -4,12 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2696
+
+- The Fortress and Camp pages no longer change their stat rows just after opening on a computer *(fix attempt - still being verified)*
+
 ## v0.0.29-P2690
 
 - The Lumber Mill, Quarry and Thresher now make wood, stone and straw by themselves, even while the game is closed
-
-## v0.0.29-P2688
-
 - The Library's research list now shows every group, what opens the closed ones, and the next thing to unlock
 - With a long name, the Character page no longer runs off the screen in a squarer window *(fix attempt - still being verified)*
 - The web files check judges a branch from where it was cut *(fix attempt - still being verified)*
@@ -58,6 +59,12 @@ publish - do not edit by hand.
 - On Android, alerts for finished work now also arrive after you leave with the Quit button
 - A battle layout saved by an older build fits a later text size *(fix attempt - still being verified)*
 - Soldier health, soldier armor and weapon durability are off sale until something in Defend can hurt a soldier or weapon. Gold spent on them is returned *(fix attempt - still being verified)*
+
+## v0.0.29-P2688
+
+- The Library's research list now shows every group, what opens the closed ones, and the next thing to unlock
+- With a long name, the Character page no longer runs off the screen in a squarer window *(fix attempt - still being verified)*
+- The web files check judges a branch from where it was cut *(fix attempt - still being verified)*
 
 ## v0.0.29-P2657
 
