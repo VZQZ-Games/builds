@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2742
+
+- Opening the art or wallet strip in the top bar no longer makes its icons slide down, even with the largest text
+- Exploring runs smoother, mostly on slower phones
+- The launcher now spots a damaged download and fetches it again before installing it *(fix attempt - still being verified)*
+- Rocks, paths and the campfire in the Vale no longer draw over your hero *(fix attempt - still being verified)*
+
 ## v0.0.29-P2735
 
 - Five rock spikes in the rat cave now stop you at their base instead of on the open floor beside it *(fix attempt - still being verified)*
