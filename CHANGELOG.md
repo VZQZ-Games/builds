@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2735
+
+- Five rock spikes in the rat cave now stop you at their base instead of on the open floor beside it *(fix attempt - still being verified)*
+
 ## v0.0.29-P2732
 
 - Turning your phone no longer closes the fortress, hero or wallet window, and the settings menu keeps a change you have not saved yet
