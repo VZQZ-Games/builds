@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2727
+
+- The hero window stays on the screen when your hero has a long name
+- With big text, item names in the commander's window now show in full instead of being cut off *(fix attempt - still being verified)*
+- With big text on a small phone, the open wallet strip now shows two resources per row and the Fortress and Commander buttons stay at the top *(fix attempt - still being verified)*
+
 ## v0.0.29-P2724
 
 - The hero window now fits the screen when you hold the phone upright with the biggest text size *(fix attempt - still being verified)*
