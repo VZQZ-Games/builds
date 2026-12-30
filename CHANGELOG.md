@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2730
+
+- A long fortress name no longer pushes the fortress window and its close button off the screen at large text sizes
+- At large text sizes, the note under Fort Move Speed reads as a sentence instead of a column of single words *(fix attempt - still being verified)*
+
 ## v0.0.29-P2728
 
 - The list showing where a stat comes from stays on the screen at large text sizes, and you can scroll it to the total
