@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2724
+
+- The hero window now fits the screen when you hold the phone upright with the biggest text size *(fix attempt - still being verified)*
+
 ## v0.0.29-P2723
 
 - The top bar now darkens with the rest of the screen when a window is open *(fix attempt - still being verified)*
