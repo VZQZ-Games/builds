@@ -1,1 +1,1 @@
-launcher release refreshed by launcher-publish run 52054126681 (v1.1.76)
+launcher release refreshed by launcher-publish run 52825017311 (v1.1.77)
