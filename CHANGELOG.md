@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2728
+
+- The list showing where a stat comes from stays on the screen at large text sizes, and you can scroll it to the total
+
 ## v0.0.29-P2727
 
 - The hero window stays on the screen when your hero has a long name
