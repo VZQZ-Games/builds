@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2732
+
+- Turning your phone no longer closes the fortress, hero or wallet window, and the settings menu keeps a change you have not saved yet
+- Stat lists with long names no longer run off the side of an upright phone at large text sizes *(fix attempt - still being verified)*
+
 ## v0.0.29-P2730
 
 - A long fortress name no longer pushes the fortress window and its close button off the screen at large text sizes
