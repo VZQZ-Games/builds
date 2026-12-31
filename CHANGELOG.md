@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2779
+
+- A change to any script the documents are drawn with rebuilds them *(fix attempt - still being verified)*
+- The desktop copy of the web game is remade from the base in use *(fix attempt - still being verified)*
+
 ## v0.0.29-P2772
 
 - On a phone held sideways, the title and the Reset view button no longer cover your hero's face in the hero view *(fix attempt - still being verified)*
