@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2783
+
+- The arrow on the Filter button is now large enough to see clearly *(fix attempt - still being verified)*
+- Battle windows now keep their proper size, title bars and button words after you turn the phone, change the text size or cancel out of Customize *(fix attempt - still being verified)*
+- A stat raised past its maximum by free levels now shows its maximum level instead of a number like 1999/1000 *(fix attempt - still being verified)*
+
 ## v0.0.29-P2779
 
 - A change to any script the documents are drawn with rebuilds them *(fix attempt - still being verified)*
