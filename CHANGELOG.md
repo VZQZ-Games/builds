@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2761
+
+- In the 3D view, a monster that falls on your hero no longer hides them
+- Opening the wallet while exploring no longer puts the map on top of the title window, unless your own saved layout places them that way
+- At the largest text size, Walk, Run and Attack stay on the screen in the hero view on a sideways phone *(fix attempt - still being verified)*
+
 ## v0.0.29-P2757
 
 - In the 3D view, the monster you are fighting stays solid in front of you and only turns see-through when it blocks your view of your hero
