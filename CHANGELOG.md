@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2754
+
+- In the 3D view you can always see your hero and the ground, even against a wall of trees or with a big monster behind you *(fix attempt - still being verified)*
+- Walk, Run and Attack under your hero always show the whole word, even on a small sideways screen *(fix attempt - still being verified)*
+- Opening the Art or wallet strip while exploring no longer nudges the icons beside it
+- The rat in the 3D view now moves its legs and body when it walks and attacks *(fix attempt - still being verified)*
+
 ## v0.0.29-P2749
 
 - At large text sizes, the fortress, hero and wallet windows stay centred and the right size when you turn your phone *(fix attempt - still being verified)*
