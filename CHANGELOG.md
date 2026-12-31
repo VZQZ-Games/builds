@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2749
+
+- At large text sizes, the fortress, hero and wallet windows stay centred and the right size when you turn your phone *(fix attempt - still being verified)*
+- Grass beside a Vale tree no longer draws over your hero's legs
+- Enemies in the 3D view now walk when they move and stand at rest again after they attack *(fix attempt - still being verified)*
+- Grass and low plants beside some Vale trees no longer draw over your hero *(fix attempt - still being verified)*
+
 ## v0.0.29-P2744
 
 - Maintenance build (no player-facing changes in this range).
