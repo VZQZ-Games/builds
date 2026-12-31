@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2757
+
+- In the 3D view, the monster you are fighting stays solid in front of you and only turns see-through when it blocks your view of your hero
+
 ## v0.0.29-P2754
 
 - In the 3D view you can always see your hero and the ground, even against a wall of trees or with a big monster behind you *(fix attempt - still being verified)*
