@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2765
+
+- A map you have moved and saved now steps clear of the title window while the wallet or cheat strip is open, then goes back to its place *(fix attempt - still being verified)*
+
 ## v0.0.29-P2763
 
 - At the largest text sizes on a sideways phone, the hero view now shows your whole hero instead of hiding him behind its title and buttons
