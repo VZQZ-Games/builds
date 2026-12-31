@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2772
+
+- On a phone held sideways, the title and the Reset view button no longer cover your hero's face in the hero view *(fix attempt - still being verified)*
+- A picture cap goes up only with Nathan's yes *(fix attempt - still being verified)*
+- At larger text sizes the hero view on the Throne tab now shows your hero's whole head, and opening it no longer pushes buttons off the edge of a small screen
+
 ## v0.0.29-P2765
 
 - A map you have moved and saved now steps clear of the title window while the wallet or cheat strip is open, then goes back to its place *(fix attempt - still being verified)*
