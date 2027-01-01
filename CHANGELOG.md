@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2833
+
+- In Defend, tapping an enemy as it passes a tree or rock now opens its window *(fix attempt - still being verified)*
+- Tapping the bottom edge of the zoom window's plus button now zooms in, as the rest of the button does
+- The Game Log's text is the right size straight after you change the text size during a battle *(fix attempt - still being verified)*
+- When you reopen a trip, the hero is now drawn where he really stands instead of on top of a rock until his first step *(fix attempt - still being verified)*
+
 ## v0.0.29-P2828
 
 - The line that says why something is locked is now easy to read in the Library and the building list *(fix attempt - still being verified)*
