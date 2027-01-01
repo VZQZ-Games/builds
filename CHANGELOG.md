@@ -4,6 +4,13 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2851
+
+- In the 3D view, a spawn ring goes back to its normal thickness once the enemy has respawned *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Twelve documents match today's game
+
 ## v0.0.29-P2846
 
 - Maintenance build (no player-facing changes in this range).
