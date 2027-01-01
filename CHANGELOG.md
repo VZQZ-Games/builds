@@ -4,6 +4,28 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2818
+
+- The Armory, Guardhouse and Hall now promise a new research rank only when their next level really opens one *(fix attempt - still being verified)*
+- A damaged saved copy of the web game is fetched again even when its size is right *(fix attempt - still being verified)*
+- The web deploy saves its base where the runner account may write *(fix attempt - still being verified)*
+- On Mac, progress made while your computer slept now shows up when you come back to the game window, instead of up to ten minutes later *(fix attempt - still being verified)*
+- If your cloud save is ever empty, the game now replaces it with the good save on your device, so your other devices can find it
+- Buildings now say what their next level gives you, on their own page and in the Confirm Purchase window, before you pay
+- Headings in the narrowest building list are larger and easier to read, and the game remembers the list width you pick
+- The run bar no longer twitches wider and narrower as its clock counts *(fix attempt - still being verified)*
+- The zoom buttons are now big enough to read and tap on a phone held sideways *(fix attempt - still being verified)*
+- The Fallen Treant, the fire-breathing dragon and other creatures no longer have a smeared strip under them
+- At the largest text size, the names at the top of the screen show in full, lists no longer cover them, and stat tabs are easier to read
+- On an upright phone, the action bar and Game Log no longer cover the Character window, and the Game Log's top line is no longer cut off *(fix attempt - still being verified)*
+- A stat's breakdown now stops at its maximum level and shows what free levels add on a line of its own
+- The Gold, XP and Spoils you earn no longer pop up behind the battle windows
+- A trip saved right behind a rock at the Vale avalanche no longer leaves your hero stuck
+- Your hero's leg no longer shows on top of the front wall in the cottage and the woodsman's cabin *(fix attempt - still being verified)*
+- Two small rocks by the Vale avalanche now stop your hero *(fix attempt - still being verified)*
+- Hit numbers no longer pop up on top of the Gold and XP you earn, whichever side the enemy is on
+- Gold, XP and Spoils that pop up together in a fight no longer cover each other, and quick kills add up into one total
+
 ## v0.0.29-P2783
 
 - The arrow on the Filter button is now large enough to see clearly *(fix attempt - still being verified)*
