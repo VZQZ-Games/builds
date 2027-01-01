@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2824
+
+- A battle window you resize in Customize HUD now stays where you left it when you press Save
+
 ## v0.0.29-P2823
 
 - On a phone held sideways with large text, you can scroll to the choices in a pick window while its filters are open, and the filters stay open when you turn the phone
