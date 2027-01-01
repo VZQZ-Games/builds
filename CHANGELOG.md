@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2837
+
+- On desktop, pressing Save in Settings no longer changes the width of your columns *(fix attempt - still being verified)*
+- With the biggest text in Defend, the run bar no longer slides under the Options tab, and the time to the next wave always reads in full *(fix attempt - still being verified)*
+
 ## v0.0.29-P2833
 
 - In Defend, tapping an enemy as it passes a tree or rock now opens its window *(fix attempt - still being verified)*
