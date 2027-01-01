@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2867
+
+- The building art script saves drafts under the name the game looks for *(fix attempt - still being verified)*
+
+Behind the scenes:
+- Only flat-picture props get the 3D ground oval
+- The art guides match the art and scripts on main
+
 ## v0.0.29-P2861
 
 - With the biggest text in Defend, the Actions window no longer covers the zoom buttons or jumps to another place *(fix attempt - still being verified)*
