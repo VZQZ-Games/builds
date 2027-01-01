@@ -4,6 +4,14 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2844
+
+- In the 3D view, the hero now walks away from a fight instead of sliding in his fighting pose *(fix attempt - still being verified)*
+- On desktop, the building names you choose to show are still there after you restart the game
+- Switching accounts quickly no longer shows a question about the previous account's other device *(fix attempt - still being verified)*
+- A fortress you delete while offline no longer comes back if the game briefly cannot read its list of waiting deletes *(fix attempt - still being verified)*
+- A quick tap on an enemy now opens its window even if another enemy walks past as you tap *(fix attempt - still being verified)*
+
 ## v0.0.29-P2837
 
 - On desktop, pressing Save in Settings no longer changes the width of your columns *(fix attempt - still being verified)*
