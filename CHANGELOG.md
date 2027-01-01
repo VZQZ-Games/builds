@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2819
+
+- The side menu on desktop keeps its building names at the biggest text size
+
 ## v0.0.29-P2818
 
 - The Armory, Guardhouse and Hall now promise a new research rank only when their next level really opens one *(fix attempt - still being verified)*
