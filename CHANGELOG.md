@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2826
+
+- In the 3D view, the hero now walks and runs smoothly instead of sliding along in his standing pose *(fix attempt - still being verified)*
+- Making the game window narrower no longer pushes the Character page and its buttons off the screen *(fix attempt - still being verified)*
+
 ## v0.0.29-P2824
 
 - A battle window you resize in Customize HUD now stays where you left it when you press Save
