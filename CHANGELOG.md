@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2828
+
+- The line that says why something is locked is now easy to read in the Library and the building list *(fix attempt - still being verified)*
+
 ## v0.0.29-P2826
 
 - In the 3D view, the hero now walks and runs smoothly instead of sliding along in his standing pose *(fix attempt - still being verified)*
