@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2889
+
+- Windows and menus are plain dark again, without the wood grain and gray stone *(fix attempt - still being verified)*
+- Point at an enemy you can inspect and it lights up while your cursor becomes a question mark
+
 ## v0.0.29-P2887
 
 - The workbench in the builder's house covers your legs again when you stand behind its far end
