@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2880
+
+- New games now start with the 2D player on Normal graphics; your saved choice is kept
+- Bram introduces himself properly the first time you meet him *(fix attempt - still being verified)*
+- Saving or leaving Settings no longer changes the size of a window you resized by hand
+
 ## v0.0.29-P2875
 
 - Coming back to the game in your browser tab now checks right away for a new version and for newer saves
