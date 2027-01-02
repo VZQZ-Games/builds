@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2883
+
+- The Equipment and Stats buttons are now on the hotkey bar with their own number keys, and the health line is thicker and fills its window
+- The map keeps the zoom you set when you go in and out of a cottage, and Adventure opens at the zoom you last used *(fix attempt - still being verified)*
+
 ## v0.0.29-P2881
 
 - The giant rat and the dying man now stand fully clear of the fog when you walk up to them *(fix attempt - still being verified)*
