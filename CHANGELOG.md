@@ -4,6 +4,12 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2870
+
+- You can now delete your whole account, and everything saved with it, from the sign-in screen or our website
+- The Sans-serif Font setting now changes the lettering to a plain sans-serif font
+- People and monsters standing at the edge of the Vale's forest or water now stay where they were when you load a save
+
 ## v0.0.29-P2867
 
 - The building art script saves drafts under the name the game looks for *(fix attempt - still being verified)*
