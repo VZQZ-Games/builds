@@ -4,6 +4,11 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2875
+
+- Coming back to the game in your browser tab now checks right away for a new version and for newer saves
+- If the server turns away an older save because it already has a newer one, the game no longer counts it as backed up *(fix attempt - still being verified)*
+
 ## v0.0.29-P2872
 
 - Maintenance build (no player-facing changes in this range).
