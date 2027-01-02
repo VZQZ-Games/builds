@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2885
+
+- The firewood in Bram's house now stands straight against its wall, and you no longer slip behind it *(fix attempt - still being verified)*
+
 ## v0.0.29-P2883
 
 - The Equipment and Stats buttons are now on the hotkey bar with their own number keys, and the health line is thicker and fills its window
