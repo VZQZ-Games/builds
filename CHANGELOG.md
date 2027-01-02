@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2881
+
+- The giant rat and the dying man now stand fully clear of the fog when you walk up to them *(fix attempt - still being verified)*
+
 ## v0.0.29-P2880
 
 - New games now start with the 2D player on Normal graphics; your saved choice is kept
