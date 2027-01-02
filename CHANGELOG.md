@@ -4,6 +4,10 @@ Cumulative per-build release notes, newest first. REGENERATED from the
 release bodies by .github/scripts/repair_release_notes.py on every
 publish - do not edit by hand.
 
+## v0.0.29-P2887
+
+- The workbench in the builder's house covers your legs again when you stand behind its far end
+
 ## v0.0.29-P2885
 
 - The firewood in Bram's house now stands straight against its wall, and you no longer slip behind it *(fix attempt - still being verified)*
